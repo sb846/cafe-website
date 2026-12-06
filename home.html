@@ -15,8 +15,8 @@
                     <image src="assets/logo.webp" height="50px" width="100px">
                 </div>
                 <div class="menubar2">
-                    <div><a href="home" class="myoptions">home</a></div>
-                    <div><a href="menu" class="myoptions">menu</a></div>
+                    <div><a href="home.html" class="myoptions">home</a></div>
+                    <div><a href="mainmenu.html" class="myoptions">menu</a></div>
                     <div><a href="booking" class="myoptions">booking</a></div>
                 </div>
                 <div class="menubar3">
@@ -38,11 +38,28 @@
             </div>
         </div>
 
-        <div class="white-card"> 
-<p>NAME</p>
-<input type="text" placeholder="your name">
-<p>PHONE</p>
-<input type="text" placeholder="your phone number">
+        <div class="white-card">
+            <div class="input-box">
+                <label class="name">NAME</label>
+                <input type="text" placeholder="your name" class="input">
+            </div>
+
+            <div class="input-box">
+                <label class="name">PHONE</label>
+                <input type="text" placeholder="your phone number" class="input">
+            </div>
+            <div class="input-box">
+                <label class="name">DATE</label>
+                <input type="date" placeholder="enter date" class="input">
+            </div>
+
+            <div class="input-box">
+                <label class="name"> NO. OF PEOPLE</label>
+                <input type="number" placeholder="enter number of people" class="input">
+            </div>
+            <div class="input-box">
+                <button type="submit" class="availability-btn">CHECK AVAILABILITY</button>
+            </div>
         </div>
 
         <div class="menu">
@@ -70,21 +87,34 @@
             <div class="survice2"></div>
             <div class="survice3"></div>
         </div>
-        <div>
-            <h1>booking</h1>
-            <form>
-                <label="fname">full name</label>
-                    <input type="text" placeholder="enter your full name" /><br>
 
-                    <label="fname">phone number</label>
-                        <input type="number" placeholder="enter your phone number" /><br>
+        <div class="booking">
 
-                        <label="fname">date</label>
-                            <input type="date" placeholder="enter date" /><br>
+            <div>
+                <h1>booking</h1>
+            </div>
+            <div class="booking1">
+                <div class="booking-input-box">
+                    <label>Full name</label>
+                    <input type="text" placeholder="enter your full name" class="input" />
+                </div>
 
-                            <label="fname">address</label>
-                                <input type="text" placeholder="enter your address" /><br>
-            </form>
+                <div class="booking-input-box">
+                    <label>phone number</label>
+                    <input type="number" placeholder="enter your phone number" class="input" /><br>
+                </div>
+
+                <div class="booking-input-box">
+                    <label>date</label>
+                    <input type="date" placeholder="enter date" class="input" /><br>
+                </div>
+
+                <div class="booking-input-box">
+                    <label>address</label>
+                    <input type="text" placeholder="enter your address" class="input" /><br>
+                </div>
+
+            </div>
         </div>
 
         <div class="footer">
