@@ -48,11 +48,7 @@
 
 }
 
-.menubar3 {
-    display: flex;
-    align-items: center;
 
-}
 
 .login-btn {
     padding: 10px 24px;
@@ -76,6 +72,7 @@
     object-fit: cover;
     /* Fills the container without stretching */
     z-index: 1;
+
 }
 
 .myoptions {
@@ -96,14 +93,51 @@
     /* Lets clicks pass through to video controls*/
 }
 
-.white-card{
+.white-card {
     background-color: white;
-    width:500px;
+    width: 900px;
+    height: 150px;
     margin: auto;
-    margin-top: -80px;
+    margin-top: -100px;
     padding: 25px;
-    border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    z-index: 999;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 15px;
+
+}
+
+.name {
+    height: 30px;
+    border-color: 8D493A;
+}
+
+.input {
+    height: 30px;
+    color: #c65d25;
+    border-color: #c65d25;
+    border: 1px solid #8BCCB9;
+    border-radius: 12px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.availability-btn {
+    height: 50px;
+    background-color: C18652;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid #ffffff
 }
 
 .footer {
@@ -117,7 +151,7 @@
     flex-direction: column;
     align-items: center;
     text-align: center;
-  padding: 25px;
+    padding: 25px;
 }
 
 .menulist {
@@ -137,4 +171,34 @@
 .zoom-img:hover {
     transform: scale(1.2) rotate(20deg);
     /* Zooms in to 120% size */
+}
+
+.booking {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    border: 1px solid gray;
+    margin: 20px;
+    width: 300px;
+    border-radius: 15px;
+}
+
+.booking1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+}
+
+.booking-input-box {
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+    color: #c65d25;
+    align-items: center;
+     
 }
