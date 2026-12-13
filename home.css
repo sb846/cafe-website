@@ -1,4 +1,4 @@
-.flex-container {
+ .flex-container {
     display: flex;
     flex-direction: column;
     background-color: rgb(119, 46, 13);
@@ -144,6 +144,8 @@
     display: flex;
     flex-direction: row;
     justify-content: space-around;
+    padding-top: 50px;
+    padding-bottom: 50px;
 }
 
 .menu {
@@ -201,4 +203,7 @@
     color: #c65d25;
     align-items: center;
      
+}
+.options{
+    color: black;
 }
